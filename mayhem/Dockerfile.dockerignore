@@ -1,0 +1,10 @@
+# Prune the build context; .git is deliberately kept (the image holds the full mayhem branch).
+# Nothing here is read by mayhem/build.sh or mayhem/test.sh.
+images/
+debug/
+flux-klein-*/
+flux-3-klein*/
+zimage-*/
+*.safetensors
+*.gguf
+*.bin
